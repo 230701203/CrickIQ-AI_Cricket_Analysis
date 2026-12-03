@@ -1,0 +1,7 @@
+id,tournament_id,tournament_name,home_team_id,away_team_id,venue_id,scheduled_at,status,overs,toss_winner_id,toss_decision,winner_team_id,result_text
+match-1,tourn-1,T20 International Championship 2026,team-ind,team-aus,ven-2,2026-08-27T10:00:00.000Z,live,20,team-ind,bat,,India batting (1st innings)
+match-2,tourn-1,T20 International Championship 2026,team-eng,team-pak,ven-6,2026-08-28T14:30:00.000Z,scheduled,20,,,,,Scheduled fixture
+match-3,tourn-1,T20 International Championship 2026,team-ind,team-eng,ven-1,2026-08-25T14:00:00.000Z,completed,20,team-ind,bat,team-ind,India won by 28 runs
+match-4,tourn-1,T20 International Championship 2026,team-aus,team-nz,ven-4,2026-08-24T08:30:00.000Z,completed,20,team-aus,bowl,team-aus,Australia won by 6 wickets
+match-5,tourn-1,T20 International Championship 2026,team-pak,team-nz,ven-8,2026-08-22T15:00:00.000Z,completed,20,team-nz,bat,team-nz,New Zealand won by 14 runs
+match-6,tourn-2,Trans-Tasman T20 Cup,team-aus,team-nz,ven-5,2026-09-10T09:00:00.000Z,upcoming,20,,,,,1st T20I at SCG

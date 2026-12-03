@@ -1,0 +1,261 @@
+match_id,date,team_a,team_b,venue,city,event,toss_winner,toss_decision,winner,margin,first_innings_total,elo_a_pre,elo_b_pre
+1373579,2023-12-12,England,West Indies,Kensington Oval,Bridgetown,England tour of West Indies,West Indies,field,West Indies,4 wkts,171,1623.8,1540.4
+1387598,2023-12-12,India,South Africa,"St George's Park, Gqeberha",Gqeberha,India tour of South Africa,South Africa,field,South Africa,5 wkts,180,1722.7,1576.3
+1373580,2023-12-14,West Indies,England,"National Cricket Stadium, St George's, Grenada",St George's,England tour of West Indies,England,field,West Indies,10 runs,176,1555.2,1609.0
+1387599,2023-12-14,India,South Africa,"Wanderers Stadium, Johannesburg",Johannesburg,India tour of South Africa,South Africa,field,India,106 runs,201,1705.9,1593.1
+1373581,2023-12-16,West Indies,England,"National Cricket Stadium, St George's, Grenada",St George's,England tour of West Indies,England,field,England,7 wkts,222,1569.0,1595.1
+1373582,2023-12-19,England,West Indies,"Brian Lara Stadium, Tarouba, Trinidad",Tarouba,England tour of West Indies,West Indies,field,England,75 runs,267,1606.2,1557.9
+1373583,2023-12-21,England,West Indies,"Brian Lara Stadium, Tarouba, Trinidad",Tarouba,England tour of West Indies,West Indies,field,West Indies,4 wkts,132,1616.6,1547.6
+1388213,2023-12-27,New Zealand,Bangladesh,"McLean Park, Napier",Napier,Bangladesh tour of New Zealand,Bangladesh,field,Bangladesh,5 wkts,134,1644.4,1522.7
+1388214,2023-12-29,New Zealand,Bangladesh,"Bay Oval, Mount Maunganui",Mount Maunganui,Bangladesh tour of New Zealand,Bangladesh,field,,no result,72,1628.4,1538.8
+1388215,2023-12-31,Bangladesh,New Zealand,"Bay Oval, Mount Maunganui",Mount Maunganui,Bangladesh tour of New Zealand,New Zealand,field,New Zealand,17 runs,110,1538.8,1628.4
+1388216,2024-01-12,New Zealand,Pakistan,"Eden Park, Auckland",Auckland,Pakistan tour of New Zealand,Pakistan,field,New Zealand,46 runs,226,1637.3,1637.3
+1388217,2024-01-14,New Zealand,Pakistan,"Seddon Park, Hamilton",Hamilton,Pakistan tour of New Zealand,Pakistan,field,New Zealand,21 runs,194,1649.3,1625.3
+1388218,2024-01-17,New Zealand,Pakistan,"University Oval, Dunedin",Dunedin,Pakistan tour of New Zealand,Pakistan,field,New Zealand,45 runs,224,1660.5,1614.1
+1388219,2024-01-19,Pakistan,New Zealand,"Hagley Oval, Christchurch",Christchurch,Pakistan tour of New Zealand,New Zealand,field,New Zealand,7 wkts,158,1603.7,1670.9
+1388220,2024-01-21,Pakistan,New Zealand,"Hagley Oval, Christchurch",Christchurch,Pakistan tour of New Zealand,Pakistan,bat,Pakistan,42 runs,134,1594.0,1680.6
+1375850,2024-02-09,Australia,West Indies,"Bellerive Oval, Hobart",Hobart,West Indies tour of Australia,West Indies,field,Australia,11 runs,213,1612.7,1562.0
+1375851,2024-02-11,Australia,West Indies,Adelaide Oval,Adelaide,West Indies tour of Australia,West Indies,field,Australia,34 runs,241,1623.0,1551.7
+1375852,2024-02-13,West Indies,Australia,Perth Stadium,Perth,West Indies tour of Australia,West Indies,bat,West Indies,37 runs,220,1542.1,1632.6
+1388223,2024-02-21,New Zealand,Australia,"Sky Stadium, Wellington",Wellington,Australia tour of New Zealand,New Zealand,bat,Australia,6 wkts,215,1665.7,1617.5
+1388224,2024-02-23,Australia,New Zealand,"Eden Park, Auckland",Auckland,Australia tour of New Zealand,New Zealand,field,Australia,72 runs,174,1631.2,1652.0
+1388225,2024-02-25,Australia,New Zealand,"Eden Park, Auckland",Auckland,Australia tour of New Zealand,New Zealand,field,Australia,27 runs,118,1643.9,1639.3
+1424829,2024-04-18,New Zealand,Pakistan,Rawalpindi Cricket Stadium,Rawalpindi,New Zealand tour of Pakistan,New Zealand,bat,,no result,2,1627.5,1608.9
+1424830,2024-04-20,New Zealand,Pakistan,Rawalpindi Cricket Stadium,Rawalpindi,New Zealand tour of Pakistan,Pakistan,field,Pakistan,7 wkts,90,1627.5,1608.9
+1424831,2024-04-21,Pakistan,New Zealand,Rawalpindi Cricket Stadium,Rawalpindi,New Zealand tour of Pakistan,New Zealand,field,New Zealand,7 wkts,178,1621.5,1614.8
+1424832,2024-04-25,New Zealand,Pakistan,"Gaddafi Stadium, Lahore",Lahore,New Zealand tour of Pakistan,Pakistan,field,New Zealand,4 runs,178,1627.1,1609.3
+1424833,2024-04-27,Pakistan,New Zealand,"Gaddafi Stadium, Lahore",Lahore,New Zealand tour of Pakistan,New Zealand,field,Pakistan,9 runs,178,1597.9,1638.5
+1426830,2024-05-10,Pakistan,Ireland,"Clontarf Cricket Club Ground, Dublin",Dublin,Pakistan tour of Ireland,Ireland,field,Ireland,5 wkts,182,1611.3,1498.4
+1426831,2024-05-12,Ireland,Pakistan,"Clontarf Cricket Club Ground, Dublin",Dublin,Pakistan tour of Ireland,Pakistan,field,Pakistan,7 wkts,193,1514.2,1595.6
+1426832,2024-05-14,Ireland,Pakistan,"Clontarf Cricket Club Ground, Dublin",Dublin,Pakistan tour of Ireland,Pakistan,field,Pakistan,6 wkts,178,1504.9,1604.8
+1385688,2024-05-25,England,Pakistan,Edgbaston,Birmingham,Pakistan tour of England,Pakistan,field,England,23 runs,183,1602.2,1613.4
+1385690,2024-05-30,Pakistan,England,The Oval,London,Pakistan tour of England,England,field,England,7 wkts,157,1601.0,1614.6
+1415706,2024-06-04,Scotland,England,Kensington Oval,Bridgetown,ICC Men's T20 World Cup,Scotland,bat,,no result,90,1551.1,1626.2
+1415708,2024-06-05,Ireland,India,"Nassau County International Cricket Stadium, New York",New York,ICC Men's T20 World Cup,India,field,India,8 wkts,96,1537.8,1714.1
+1415710,2024-06-05,Australia,Oman,Kensington Oval,Bridgetown,ICC Men's T20 World Cup,Oman,field,Australia,39 runs,164,1655.7,1585.1
+1415711,2024-06-06,Pakistan,United States of America,"Grand Prairie Stadium, Dallas",Dallas,ICC Men's T20 World Cup,United States of America,field,,tie,159,1589.5,1568.9
+1415717,2024-06-08,Australia,England,Kensington Oval,Bridgetown,ICC Men's T20 World Cup,England,field,Australia,36 runs,201,1665.3,1626.2
+1415719,2024-06-09,India,Pakistan,"Nassau County International Cricket Stadium, New York",New York,ICC Men's T20 World Cup,Pakistan,field,India,6 runs,119,1720.5,1589.5
+1415722,2024-06-11,Canada,Pakistan,"Nassau County International Cricket Stadium, New York",New York,ICC Men's T20 World Cup,Pakistan,field,Pakistan,7 wkts,106,1536.5,1581.8
+1415724,2024-06-11,Namibia,Australia,"Sir Vivian Richards Stadium, North Sound, Antigua",North Sound,ICC Men's T20 World Cup,Australia,field,Australia,9 wkts,72,1588.7,1676.0
+1415725,2024-06-12,United States of America,India,"Nassau County International Cricket Stadium, New York",New York,ICC Men's T20 World Cup,India,field,India,7 wkts,110,1568.9,1728.2
+1415726,2024-06-12,West Indies,New Zealand,"Brian Lara Stadium, Tarouba, Trinidad",Tarouba,ICC Men's T20 World Cup,New Zealand,field,West Indies,13 runs,149,1622.1,1625.1
+1415728,2024-06-13,Oman,England,"Sir Vivian Richards Stadium, North Sound, Antigua",North Sound,ICC Men's T20 World Cup,England,field,England,8 wkts,47,1563.1,1615.5
+1415732,2024-06-14,Uganda,New Zealand,"Brian Lara Stadium, Tarouba, Trinidad",Tarouba,ICC Men's T20 World Cup,New Zealand,field,New Zealand,9 wkts,40,1747.7,1613.0
+1415734,2024-06-15,England,Namibia,"Sir Vivian Richards Stadium, North Sound, Antigua",North Sound,ICC Men's T20 World Cup,Namibia,field,England,41 runs,122,1625.7,1579.6
+1415735,2024-06-15,Scotland,Australia,"Darren Sammy National Cricket Stadium, Gros Islet, St Lucia",Gros Islet,ICC Men's T20 World Cup,Australia,field,Australia,5 wkts,180,1577.2,1685.0
+1415736,2024-06-16,Ireland,Pakistan,"Central Broward Regional Park Stadium Turf Ground, Lauderhill",Lauderhill,ICC Men's T20 World Cup,Pakistan,field,Pakistan,3 wkts,106,1519.2,1592.3
+1415739,2024-06-17,Papua New Guinea,New Zealand,"Brian Lara Stadium, Tarouba, Trinidad",Tarouba,ICC Men's T20 World Cup,New Zealand,field,New Zealand,7 wkts,78,1545.6,1629.4
+1415742,2024-06-19,West Indies,England,"Darren Sammy National Cricket Stadium, Gros Islet, St Lucia",Gros Islet,ICC Men's T20 World Cup,England,field,England,8 wkts,180,1634.2,1636.1
+1415744,2024-06-20,Bangladesh,Australia,"Sir Vivian Richards Stadium, North Sound, Antigua",North Sound,ICC Men's T20 World Cup,Australia,field,Australia,28 runs,140,1567.6,1693.4
+1415745,2024-06-21,South Africa,England,"Darren Sammy National Cricket Stadium, Gros Islet, St Lucia",Gros Islet,ICC Men's T20 World Cup,England,field,South Africa,7 runs,163,1610.8,1648.1
+1415747,2024-06-22,India,Bangladesh,"Sir Vivian Richards Stadium, North Sound, Antigua",North Sound,ICC Men's T20 World Cup,Bangladesh,field,India,50 runs,196,1735.0,1559.8
+1415749,2024-06-23,United States of America,England,Kensington Oval,Bridgetown,ICC Men's T20 World Cup,England,field,England,10 wkts,115,1541.8,1634.8
+1415751,2024-06-24,India,Australia,"Darren Sammy National Cricket Stadium, Gros Islet, St Lucia",Gros Islet,ICC Men's T20 World Cup,Australia,field,India,24 runs,205,1741.4,1701.2
+1415754,2024-06-27,India,England,"Providence Stadium, Guyana",Providence,ICC Men's T20 World Cup,England,field,India,68 runs,171,1752.1,1643.6
+1415755,2024-06-29,India,South Africa,Kensington Oval,Bridgetown,ICC Men's T20 World Cup,India,bat,India,7 runs,176,1760.4,1636.3
+1420223,2024-07-06,Zimbabwe,India,Harare Sports Club,Harare,India tour of Zimbabwe,India,field,Zimbabwe,13 runs,115,1532.8,1768.3
+1420224,2024-07-07,India,Zimbabwe,Harare Sports Club,Harare,India tour of Zimbabwe,India,bat,India,100 runs,234,1749.2,1551.9
+1420225,2024-07-10,India,Zimbabwe,Harare Sports Club,Harare,India tour of Zimbabwe,India,bat,India,23 runs,182,1755.1,1546.0
+1420226,2024-07-13,Zimbabwe,India,Harare Sports Club,Harare,India tour of Zimbabwe,India,field,India,10 wkts,152,1540.5,1760.6
+1420227,2024-07-14,India,Zimbabwe,Harare Sports Club,Harare,India tour of Zimbabwe,Zimbabwe,field,India,42 runs,167,1765.9,1535.2
+1442987,2024-07-27,India,Sri Lanka,Pallekele International Cricket Stadium,Kandy,India tour of Sri Lanka,Sri Lanka,field,India,43 runs,213,1770.9,1520.9
+1442988,2024-07-28,Sri Lanka,India,Pallekele International Cricket Stadium,Kandy,India tour of Sri Lanka,India,field,India,7 wkts,161,1516.3,1775.5
+1442989,2024-07-30,India,Sri Lanka,Pallekele International Cricket Stadium,Kandy,India tour of Sri Lanka,Sri Lanka,field,,tie,137,1779.9,1511.9
+1440463,2024-09-04,Scotland,Australia,"Grange Cricket Club Ground, Raeburn Place, Edinburgh",Edinburgh,Australia tour of Scotland,Australia,field,Australia,7 wkts,154,1568.8,1690.6
+1440464,2024-09-06,Australia,Scotland,"Grange Cricket Club Ground, Raeburn Place, Edinburgh",Edinburgh,Australia tour of Scotland,Scotland,field,Australia,70 runs,196,1698.6,1560.9
+1440465,2024-09-07,Scotland,Australia,"Grange Cricket Club Ground, Raeburn Place, Edinburgh",Edinburgh,Australia tour of Scotland,Australia,field,Australia,6 wkts,149,1553.4,1706.1
+1385697,2024-09-11,Australia,England,"The Rose Bowl, Southampton",Southampton,Australia tour of England,England,field,Australia,28 runs,179,1713.1,1635.3
+1385698,2024-09-13,Australia,England,"Sophia Gardens, Cardiff",Cardiff,Australia tour of England,England,field,England,3 wkts,193,1722.5,1625.9
+1439893,2024-10-06,Bangladesh,India,"Shrimant Madhavrao Scindia Cricket Stadium, Gwalior",Gwalior,Bangladesh tour of India,India,field,India,7 wkts,127,1553.4,1779.9
+1439894,2024-10-09,India,Bangladesh,Arun Jaitley Stadium,Delhi,Bangladesh tour of India,Bangladesh,field,India,86 runs,221,1785.0,1548.2
+1439895,2024-10-12,India,Bangladesh,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,Bangladesh tour of India,India,bat,India,133 runs,297,1789.9,1543.3
+1449301,2024-11-08,India,South Africa,"Kingsmead, Durban",Durban,India tour of South Africa,South Africa,field,India,61 runs,202,1794.6,1587.7
+1433373,2024-11-09,West Indies,England,Kensington Oval,Bridgetown,England tour of West Indies,England,field,England,8 wkts,182,1628.2,1641.2
+1456441,2024-11-09,New Zealand,Sri Lanka,Rangiri Dambulla International Stadium,Dambulla,New Zealand tour of Sri Lanka,New Zealand,bat,Sri Lanka,4 wkts,135,1638.6,1537.7
+1433374,2024-11-10,West Indies,England,Kensington Oval,Bridgetown,England tour of West Indies,England,field,England,7 wkts,158,1616.7,1652.7
+1449302,2024-11-10,India,South Africa,"St George's Park, Gqeberha",Gqeberha,India tour of South Africa,South Africa,field,South Africa,3 wkts,124,1800.2,1582.1
+1456442,2024-11-10,New Zealand,Sri Lanka,Rangiri Dambulla International Stadium,Dambulla,New Zealand tour of Sri Lanka,Sri Lanka,field,New Zealand,5 runs,108,1623.2,1553.1
+1449303,2024-11-13,India,South Africa,"SuperSport Park, Centurion",Centurion,India tour of South Africa,South Africa,field,India,11 runs,219,1781.5,1600.8
+1426552,2024-11-14,Australia,Pakistan,Brisbane Cricket Ground,Brisbane,Pakistan tour of Australia,Pakistan,field,Australia,29 runs,93,1707.2,1601.8
+1433375,2024-11-14,West Indies,England,"Darren Sammy National Cricket Stadium, Gros Islet, St Lucia",Gros Islet,England tour of West Indies,England,field,England,3 wkts,145,1605.9,1663.5
+1449304,2024-11-15,India,South Africa,"Wanderers Stadium, Johannesburg",Johannesburg,India tour of South Africa,India,bat,India,135 runs,283,1787.8,1594.5
+1426553,2024-11-16,Australia,Pakistan,Sydney Cricket Ground,Sydney,Pakistan tour of Australia,Australia,bat,Australia,13 runs,147,1715.7,1593.3
+1433376,2024-11-16,England,West Indies,"Darren Sammy National Cricket Stadium, Gros Islet, St Lucia",Gros Islet,England tour of West Indies,West Indies,field,West Indies,5 wkts,218,1673.5,1595.9
+1433377,2024-11-17,West Indies,England,"Darren Sammy National Cricket Stadium, Gros Islet, St Lucia",Gros Islet,England tour of West Indies,England,field,,no result,44,1610.5,1658.9
+1426554,2024-11-18,Pakistan,Australia,"Bellerive Oval, Hobart",Hobart,Pakistan tour of Australia,Pakistan,bat,Australia,7 wkts,117,1585.4,1723.6
+1444652,2024-12-01,Pakistan,Zimbabwe,"Queens Sports Club, Bulawayo",Bulawayo,Pakistan tour of Zimbabwe,Pakistan,bat,Pakistan,57 runs,165,1577.9,1578.0
+1444653,2024-12-03,Zimbabwe,Pakistan,"Queens Sports Club, Bulawayo",Bulawayo,Pakistan tour of Zimbabwe,Zimbabwe,bat,Pakistan,10 wkts,57,1566.0,1589.9
+1444654,2024-12-05,Pakistan,Zimbabwe,"Queens Sports Club, Bulawayo",Bulawayo,Pakistan tour of Zimbabwe,Pakistan,bat,Zimbabwe,2 wkts,132,1601.1,1554.8
+1432211,2024-12-10,South Africa,Pakistan,"Kingsmead, Durban",Durban,Pakistan tour of South Africa,South Africa,bat,South Africa,11 runs,183,1588.6,1587.5
+1432212,2024-12-13,Pakistan,South Africa,"SuperSport Park, Centurion",Centurion,Pakistan tour of South Africa,Pakistan,bat,South Africa,7 wkts,206,1575.6,1600.6
+1443543,2024-12-28,New Zealand,Sri Lanka,"Bay Oval, Mount Maunganui",Mount Maunganui,Sri Lanka tour of New Zealand,Sri Lanka,field,New Zealand,8 runs,172,1632.8,1543.5
+1443544,2024-12-30,New Zealand,Sri Lanka,"Bay Oval, Mount Maunganui",Mount Maunganui,Sri Lanka tour of New Zealand,Sri Lanka,field,New Zealand,45 runs,186,1641.8,1534.5
+1443545,2025-01-02,Sri Lanka,New Zealand,"Saxton Oval, Nelson",Nelson,Sri Lanka tour of New Zealand,New Zealand,field,Sri Lanka,7 runs,218,1526.1,1650.2
+1439899,2025-01-22,England,India,"Eden Gardens, Kolkata",Kolkata,England tour of India,India,field,India,7 wkts,132,1658.9,1793.7
+1439900,2025-01-25,England,India,MA Chidambaram Stadium,Chennai,England tour of India,India,field,India,2 wkts,165,1651.3,1801.3
+1439901,2025-01-28,England,India,"Niranjan Shah Stadium, Rajkot",Rajkot,England tour of India,India,field,England,26 runs,171,1644.2,1808.4
+1439902,2025-01-31,India,England,"Maharashtra Cricket Association Stadium, Pune",Pune,England tour of India,England,field,India,15 runs,181,1791.1,1661.5
+1439903,2025-02-02,India,England,"Wankhede Stadium, Mumbai",Mumbai,England tour of India,England,field,India,150 runs,247,1798.8,1653.8
+1443549,2025-03-16,Pakistan,New Zealand,"Hagley Oval, Christchurch",Christchurch,Pakistan tour of New Zealand,New Zealand,field,New Zealand,9 wkts,91,1564.4,1634.1
+1443550,2025-03-18,Pakistan,New Zealand,"University Oval, Dunedin",Dunedin,Pakistan tour of New Zealand,New Zealand,field,New Zealand,5 wkts,135,1554.8,1643.7
+1443551,2025-03-21,New Zealand,Pakistan,"Eden Park, Auckland",Auckland,Pakistan tour of New Zealand,Pakistan,field,Pakistan,9 wkts,204,1652.7,1545.8
+1443552,2025-03-23,New Zealand,Pakistan,"Bay Oval, Mount Maunganui",Mount Maunganui,Pakistan tour of New Zealand,Pakistan,field,New Zealand,115 runs,220,1637.1,1561.4
+1443553,2025-03-26,Pakistan,New Zealand,"Sky Stadium, Wellington",Wellington,Pakistan tour of New Zealand,New Zealand,field,New Zealand,8 wkts,128,1551.9,1646.5
+1483785,2025-05-28,Pakistan,Bangladesh,"Gaddafi Stadium, Lahore",Lahore,Bangladesh tour of Pakistan,Pakistan,bat,Pakistan,37 runs,201,1543.1,1574.3
+1483786,2025-05-30,Pakistan,Bangladesh,"Gaddafi Stadium, Lahore",Lahore,Bangladesh tour of Pakistan,Pakistan,bat,Pakistan,57 runs,201,1556.2,1561.2
+1483787,2025-06-01,Bangladesh,Pakistan,"Gaddafi Stadium, Lahore",Lahore,Bangladesh tour of Pakistan,Pakistan,field,Pakistan,7 wkts,196,1549.0,1568.4
+1448346,2025-06-06,England,West Indies,"Riverside Ground, Chester-le-Street",Chester-le-Street,West Indies tour of England,England,bat,England,21 runs,188,1646.5,1570.0
+1448347,2025-06-08,West Indies,England,"County Ground, Bristol",Bristol,West Indies tour of England,England,field,England,4 wkts,196,1560.6,1655.9
+1448348,2025-06-10,England,West Indies,"The Rose Bowl, Southampton",Southampton,West Indies tour of England,West Indies,field,England,37 runs,248,1664.7,1551.9
+1478866,2025-07-16,New Zealand,South Africa,Harare Sports Club,Harare,Zimbabwe Twenty20 Tri-Series,South Africa,field,New Zealand,21 runs,173,1655.3,1622.6
+1478867,2025-07-18,Zimbabwe,New Zealand,Harare Sports Club,Harare,Zimbabwe Twenty20 Tri-Series,New Zealand,field,New Zealand,8 wkts,120,1567.8,1666.2
+1472520,2025-07-20,West Indies,Australia,Sabina Park,Kingston,Australia tour of West Indies,Australia,field,Australia,3 wkts,189,1554.3,1731.1
+1491903,2025-07-20,Pakistan,Bangladesh,"Shere Bangla National Stadium, Mirpur",Dhaka,Pakistan tour of Bangladesh,Bangladesh,field,Bangladesh,7 wkts,110,1579.7,1550.9
+1472521,2025-07-22,West Indies,Australia,Sabina Park,Kingston,Australia tour of West Indies,Australia,field,Australia,8 wkts,172,1547.9,1737.4
+1478869,2025-07-22,South Africa,New Zealand,Harare Sports Club,Harare,Zimbabwe Twenty20 Tri-Series,New Zealand,field,New Zealand,7 wkts,134,1621.9,1674.9
+1491904,2025-07-22,Bangladesh,Pakistan,"Shere Bangla National Stadium, Mirpur",Dhaka,Pakistan tour of Bangladesh,Pakistan,field,Bangladesh,8 runs,133,1563.9,1566.7
+1478870,2025-07-24,New Zealand,Zimbabwe,Harare Sports Club,Harare,Zimbabwe Twenty20 Tri-Series,New Zealand,bat,New Zealand,60 runs,190,1685.1,1548.9
+1491905,2025-07-24,Pakistan,Bangladesh,"Shere Bangla National Stadium, Mirpur",Dhaka,Pakistan tour of Bangladesh,Bangladesh,field,Pakistan,74 runs,178,1554.6,1576.0
+1472522,2025-07-25,West Indies,Australia,"Warner Park, St Kitts",Basseterre,Australia tour of West Indies,Australia,field,Australia,6 wkts,214,1541.9,1743.5
+1472523,2025-07-26,West Indies,Australia,"Warner Park, St Kitts",Basseterre,Australia tour of West Indies,Australia,field,Australia,3 wkts,205,1536.2,1749.2
+1478871,2025-07-26,New Zealand,South Africa,Harare Sports Club,Harare,Zimbabwe Twenty20 Tri-Series,South Africa,field,New Zealand,3 runs,180,1692.6,1611.7
+1472524,2025-07-28,West Indies,Australia,"Warner Park, St Kitts",Basseterre,Australia tour of West Indies,Australia,field,Australia,3 wkts,170,1530.7,1754.7
+1472525,2025-07-31,Pakistan,West Indies,"Central Broward Regional Park Stadium Turf Ground, Lauderhill",Lauderhill,Pakistan tour of West Indies,West Indies,field,Pakistan,14 runs,178,1567.4,1525.6
+1472526,2025-08-02,Pakistan,West Indies,"Central Broward Regional Park Stadium Turf Ground, Lauderhill",Lauderhill,Pakistan tour of West Indies,Pakistan,bat,West Indies,2 wkts,133,1577.9,1515.0
+1472527,2025-08-03,Pakistan,West Indies,"Central Broward Regional Park Stadium Turf Ground, Lauderhill",Lauderhill,Pakistan tour of West Indies,Pakistan,bat,Pakistan,13 runs,189,1563.8,1529.1
+1478898,2025-08-10,Australia,South Africa,"Marrara Cricket Ground, Darwin",Darwin,South Africa tour of Australia,South Africa,field,Australia,17 runs,178,1759.8,1602.5
+1478899,2025-08-12,South Africa,Australia,"Marrara Cricket Ground, Darwin",Darwin,South Africa tour of Australia,Australia,field,South Africa,53 runs,218,1595.5,1766.7
+1478900,2025-08-16,South Africa,Australia,"Cazalys Stadium, Cairns",Cairns,South Africa tour of Australia,Australia,field,Australia,2 wkts,172,1613.0,1749.3
+1497874,2025-08-30,Pakistan,United Arab Emirates,Sharjah Cricket Stadium,Sharjah,United Arab Emirates T20I Tri-Series,Pakistan,bat,Pakistan,31 runs,207,1574.6,1674.3
+1497877,2025-09-04,Pakistan,United Arab Emirates,Sharjah Cricket Stadium,Sharjah,United Arab Emirates T20I Tri-Series,Pakistan,bat,Pakistan,31 runs,171,1589.9,1659.0
+1448357,2025-09-10,South Africa,England,"Sophia Gardens, Cardiff",Cardiff,South Africa tour of England,England,field,South Africa,14 runs,97,1605.5,1672.9
+1496921,2025-09-10,United Arab Emirates,India,Dubai International Cricket Stadium,Dubai,Men's T20 Asia Cup,India,field,India,9 wkts,57,1644.6,1806.1
+1448358,2025-09-12,England,South Africa,Old Trafford,Manchester,South Africa tour of England,South Africa,field,England,146 runs,304,1658.6,1619.8
+1496923,2025-09-12,Pakistan,Oman,Dubai International Cricket Stadium,Dubai,Men's T20 Asia Cup,Pakistan,bat,Pakistan,93 runs,160,1604.3,1478.6
+1496925,2025-09-14,Pakistan,India,Dubai International Cricket Stadium,Dubai,Men's T20 Asia Cup,Pakistan,bat,India,7 wkts,127,1612.1,1812.9
+1448360,2025-09-17,Ireland,England,"Malahide Cricket Ground, Dublin",Dublin,England tour of Ireland,England,field,England,4 wkts,196,1495.1,1669.3
+1496929,2025-09-17,Pakistan,United Arab Emirates,Dubai International Cricket Stadium,Dubai,Men's T20 Asia Cup,United Arab Emirates,field,Pakistan,41 runs,146,1606.4,1644.5
+1496931,2025-09-19,India,Oman,"Sheikh Zayed Stadium, Abu Dhabi",Abu Dhabi,Men's T20 Asia Cup,India,bat,India,21 runs,188,1818.6,1464.1
+1448362,2025-09-21,Ireland,England,"Malahide Cricket Ground, Dublin",Dublin,England tour of Ireland,England,field,England,6 wkts,154,1488.6,1675.7
+1496933,2025-09-21,Pakistan,India,Dubai International Cricket Stadium,Dubai,Men's T20 Asia Cup,India,field,India,6 wkts,171,1619.7,1821.4
+1496934,2025-09-23,Sri Lanka,Pakistan,"Sheikh Zayed Stadium, Abu Dhabi",Abu Dhabi,Men's T20 Asia Cup,Pakistan,field,Pakistan,5 wkts,133,1555.2,1614.0
+1496935,2025-09-24,India,Bangladesh,Dubai International Cricket Stadium,Dubai,Men's T20 Asia Cup,Bangladesh,field,India,41 runs,168,1827.1,1594.8
+1496936,2025-09-25,Pakistan,Bangladesh,Dubai International Cricket Stadium,Dubai,Men's T20 Asia Cup,Bangladesh,field,Pakistan,11 runs,135,1624.0,1589.8
+1496937,2025-09-26,India,Sri Lanka,Dubai International Cricket Stadium,Dubai,Men's T20 Asia Cup,Sri Lanka,field,,tie,202,1832.1,1545.2
+1496938,2025-09-28,Pakistan,India,Dubai International Cricket Stadium,Dubai,Men's T20 Asia Cup,India,field,India,5 wkts,146,1634.8,1832.1
+1491714,2025-10-01,New Zealand,Australia,"Bay Oval, Mount Maunganui",Mount Maunganui,Australia tour of New Zealand,Australia,field,Australia,6 wkts,181,1701.9,1756.8
+1491715,2025-10-03,Australia,New Zealand,"Bay Oval, Mount Maunganui",Mount Maunganui,Australia tour of New Zealand,New Zealand,field,,no result,16,1766.9,1691.7
+1491716,2025-10-04,New Zealand,Australia,"Bay Oval, Mount Maunganui",Mount Maunganui,Australia tour of New Zealand,Australia,field,Australia,3 wkts,156,1691.7,1766.9
+1491717,2025-10-18,England,New Zealand,"Hagley Oval, Christchurch",Christchurch,England tour of New Zealand,New Zealand,field,,no result,153,1681.8,1682.3
+1491718,2025-10-20,England,New Zealand,"Hagley Oval, Christchurch",Christchurch,England tour of New Zealand,New Zealand,field,England,65 runs,236,1681.8,1682.3
+1491719,2025-10-23,New Zealand,England,"Eden Park, Auckland",Auckland,England tour of New Zealand,England,field,,no result,38,1670.3,1693.8
+1501895,2025-10-28,South Africa,Pakistan,Rawalpindi Cricket Stadium,Rawalpindi,South Africa tour of Pakistan,Pakistan,field,South Africa,55 runs,194,1596.0,1628.9
+1478907,2025-10-29,India,Australia,"Manuka Oval, Canberra",Canberra,India tour of Australia,Australia,field,,no result,97,1838.0,1776.4
+1478908,2025-10-31,India,Australia,Melbourne Cricket Ground,Melbourne,India tour of Australia,Australia,field,Australia,4 wkts,125,1838.0,1776.4
+1501896,2025-10-31,South Africa,Pakistan,"Gaddafi Stadium, Lahore",Lahore,South Africa tour of Pakistan,Pakistan,field,Pakistan,9 wkts,110,1609.1,1615.8
+1501897,2025-11-01,South Africa,Pakistan,"Gaddafi Stadium, Lahore",Lahore,South Africa tour of Pakistan,Pakistan,field,Pakistan,4 wkts,139,1597.4,1627.6
+1478909,2025-11-02,Australia,India,"Bellerive Oval, Hobart",Hobart,India tour of Australia,India,field,India,5 wkts,186,1790.5,1823.8
+1491723,2025-11-05,West Indies,New Zealand,"Eden Park, Auckland",Auckland,West Indies tour of New Zealand,New Zealand,field,West Indies,7 runs,164,1555.4,1670.3
+1478910,2025-11-06,India,Australia,"People First Stadium, Carrara",Carrara,India tour of Australia,Australia,field,India,48 runs,167,1834.7,1779.6
+1491724,2025-11-06,New Zealand,West Indies,"Eden Park, Auckland",Auckland,West Indies tour of New Zealand,West Indies,field,New Zealand,3 runs,207,1654.5,1571.3
+1478911,2025-11-08,India,Australia,Brisbane Cricket Ground,Brisbane,India tour of Australia,Australia,field,,no result,52,1844.8,1769.5
+1491725,2025-11-09,New Zealand,West Indies,"Saxton Oval, Nelson",Nelson,West Indies tour of New Zealand,New Zealand,bat,New Zealand,9 runs,177,1663.6,1562.1
+1491726,2025-11-10,West Indies,New Zealand,"Saxton Oval, Nelson",Nelson,West Indies tour of New Zealand,New Zealand,field,,no result,38,1553.5,1672.2
+1491727,2025-11-13,West Indies,New Zealand,"University Oval, Dunedin",Dunedin,West Indies tour of New Zealand,New Zealand,field,New Zealand,8 wkts,140,1553.5,1672.2
+1502048,2025-11-18,Zimbabwe,Pakistan,Rawalpindi Cricket Stadium,Rawalpindi,Pakistan T20I Tri-Series,Pakistan,field,Pakistan,5 wkts,147,1604.7,1638.5
+1502050,2025-11-22,Sri Lanka,Pakistan,Rawalpindi Cricket Stadium,Rawalpindi,Pakistan T20I Tri-Series,Sri Lanka,bat,Pakistan,7 wkts,128,1534.8,1649.4
+1502051,2025-11-23,Pakistan,Zimbabwe,Rawalpindi Cricket Stadium,Rawalpindi,Pakistan T20I Tri-Series,Pakistan,bat,Pakistan,69 runs,195,1657.6,1604.2
+1502053,2025-11-27,Sri Lanka,Pakistan,Rawalpindi Cricket Stadium,Rawalpindi,Pakistan T20I Tri-Series,Pakistan,field,Sri Lanka,6 runs,184,1541.0,1667.7
+1502054,2025-11-29,Sri Lanka,Pakistan,Rawalpindi Cricket Stadium,Rawalpindi,Pakistan T20I Tri-Series,Pakistan,field,Pakistan,6 wkts,114,1557.2,1651.5
+1479576,2025-12-09,India,South Africa,"Barabati Stadium, Cuttack",Cuttack,South Africa tour of India,South Africa,field,India,101 runs,175,1844.8,1586.4
+1479577,2025-12-11,South Africa,India,"Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",New Chandigarh,South Africa tour of India,India,field,South Africa,51 runs,213,1582.0,1849.2
+1479578,2025-12-14,South Africa,India,"Himachal Pradesh Cricket Association Stadium, Dharamsala",Dharamsala,South Africa tour of India,India,field,India,7 wkts,117,1601.7,1829.5
+1479580,2025-12-19,India,South Africa,"Narendra Modi Stadium, Ahmedabad",Ahmedabad,South Africa tour of India,South Africa,field,India,30 runs,231,1834.6,1596.6
+1514480,2026-01-07,Sri Lanka,Pakistan,Rangiri Dambulla International Stadium,Dambulla,Pakistan tour of Sri Lanka,Pakistan,field,Pakistan,6 wkts,128,1548.3,1660.4
+1514482,2026-01-11,Sri Lanka,Pakistan,Rangiri Dambulla International Stadium,Dambulla,Pakistan tour of Sri Lanka,Pakistan,field,Sri Lanka,14 runs,160,1540.1,1668.6
+1490234,2026-01-21,India,New Zealand,"Vidarbha Cricket Association Stadium, Jamtha, Nagpur",Nagpur,New Zealand tour of India,New Zealand,field,India,48 runs,238,1839.4,1680.3
+1490235,2026-01-23,New Zealand,India,"Shaheed Veer Narayan Singh International Stadium, Raipur",Raipur,New Zealand tour of India,India,field,India,7 wkts,208,1673.4,1846.3
+1490236,2026-01-25,New Zealand,India,"Barsapara Cricket Stadium, Guwahati",Guwahati,New Zealand tour of India,India,field,India,8 wkts,153,1666.9,1852.8
+1490237,2026-01-28,New Zealand,India,"Andhra Cricket Association-Visakhapatnam District Cricket Association Stadium, Visakhapatnam",Visakhapatnam,New Zealand tour of India,India,field,New Zealand,50 runs,215,1660.8,1858.9
+1519636,2026-01-29,Pakistan,Australia,"Gaddafi Stadium, Lahore",Lahore,Australia tour of Pakistan,Pakistan,bat,Pakistan,22 runs,168,1652.4,1769.5
+1507719,2026-01-30,Sri Lanka,England,Pallekele International Cricket Stadium,Kandy,England tour of Sri Lanka,England,field,England,11 runs,133,1556.3,1693.8
+1490238,2026-01-31,India,New Zealand,"Greenfield International Stadium, Thiruvananthapuram",Thiruvananthapuram,New Zealand tour of India,India,bat,India,46 runs,271,1840.7,1679.0
+1519637,2026-01-31,Pakistan,Australia,"Gaddafi Stadium, Lahore",Lahore,Australia tour of Pakistan,Pakistan,bat,Pakistan,90 runs,198,1668.3,1753.6
+1507720,2026-02-01,Sri Lanka,England,Pallekele International Cricket Stadium,Kandy,England tour of Sri Lanka,England,field,England,6 wkts,189,1548.8,1701.3
+1519638,2026-02-01,Pakistan,Australia,"Gaddafi Stadium, Lahore",Lahore,Australia tour of Pakistan,Pakistan,bat,Pakistan,111 runs,207,1683.2,1738.7
+1507721,2026-02-03,England,Sri Lanka,Pallekele International Cricket Stadium,Kandy,England tour of Sri Lanka,England,bat,England,12 runs,128,1708.4,1541.8
+1512719,2026-02-07,Netherlands,Pakistan,Sinhalese Sports Club Ground,Colombo,ICC Men's T20 World Cup,Pakistan,field,Pakistan,3 wkts,147,1545.0,1697.1
+1512721,2026-02-07,India,United States of America,"Wankhede Stadium, Mumbai",Mumbai,ICC Men's T20 World Cup,United States of America,field,India,29 runs,161,1847.5,1601.6
+1512723,2026-02-08,England,Nepal,"Wankhede Stadium, Mumbai",Mumbai,ICC Men's T20 World Cup,England,bat,England,4 runs,184,1715.0,1653.4
+1512729,2026-02-10,United Arab Emirates,New Zealand,MA Chidambaram Stadium,Chennai,ICC Men's T20 World Cup,United Arab Emirates,bat,New Zealand,10 wkts,173,1589.9,1672.2
+1512730,2026-02-10,Pakistan,United States of America,Sinhalese Sports Club Ground,Colombo,ICC Men's T20 World Cup,United States of America,field,Pakistan,32 runs,190,1704.1,1597.0
+1512732,2026-02-11,Australia,Ireland,"R Premadasa Stadium, Colombo",Colombo,ICC Men's T20 World Cup,Australia,bat,Australia,67 runs,182,1724.8,1515.8
+1512733,2026-02-11,West Indies,England,"Wankhede Stadium, Mumbai",Mumbai,ICC Men's T20 World Cup,England,field,West Indies,30 runs,196,1552.3,1724.9
+1512736,2026-02-12,India,Namibia,Arun Jaitley Stadium,Delhi,ICC Men's T20 World Cup,Namibia,field,India,93 runs,209,1852.2,1575.5
+1512737,2026-02-13,Zimbabwe,Australia,"R Premadasa Stadium, Colombo",Colombo,ICC Men's T20 World Cup,Australia,field,Zimbabwe,23 runs,169,1590.7,1730.3
+1512741,2026-02-14,Scotland,England,"Eden Gardens, Kolkata",Kolkata,ICC Men's T20 World Cup,England,field,England,5 wkts,152,1542.5,1707.4
+1512742,2026-02-14,New Zealand,South Africa,"Narendra Modi Stadium, Ahmedabad",Ahmedabad,ICC Men's T20 World Cup,South Africa,field,South Africa,7 wkts,175,1681.4,1609.6
+1512745,2026-02-15,India,Pakistan,"R Premadasa Stadium, Colombo",Colombo,ICC Men's T20 World Cup,Pakistan,field,India,61 runs,175,1856.2,1712.5
+1512747,2026-02-16,England,Italy,"Eden Gardens, Kolkata",Kolkata,ICC Men's T20 World Cup,England,bat,England,24 runs,202,1714.1,1576.5
+1512748,2026-02-16,Australia,Sri Lanka,Pallekele International Cricket Stadium,Kandy,ICC Men's T20 World Cup,Sri Lanka,field,Sri Lanka,8 wkts,181,1713.8,1558.6
+1512749,2026-02-17,Canada,New Zealand,MA Chidambaram Stadium,Chennai,ICC Men's T20 World Cup,Canada,bat,New Zealand,8 wkts,173,1588.7,1667.0
+1512753,2026-02-18,Pakistan,Namibia,Sinhalese Sports Club Ground,Colombo,ICC Men's T20 World Cup,Pakistan,bat,Pakistan,102 runs,199,1705.2,1560.4
+1512754,2026-02-18,India,Netherlands,"Narendra Modi Stadium, Ahmedabad",Ahmedabad,ICC Men's T20 World Cup,India,bat,India,17 runs,193,1863.5,1540.9
+1512758,2026-02-20,Oman,Australia,Pallekele International Cricket Stadium,Kandy,ICC Men's T20 World Cup,Australia,field,Australia,9 wkts,104,1515.4,1696.7
+1512760,2026-02-22,England,Sri Lanka,Pallekele International Cricket Stadium,Kandy,ICC Men's T20 World Cup,Sri Lanka,field,England,51 runs,146,1721.6,1564.8
+1512761,2026-02-22,South Africa,India,"Narendra Modi Stadium, Ahmedabad",Ahmedabad,ICC Men's T20 World Cup,South Africa,bat,South Africa,76 runs,187,1634.9,1866.8
+1512763,2026-02-24,Pakistan,England,Pallekele International Cricket Stadium,Kandy,ICC Men's T20 World Cup,Pakistan,bat,England,2 wkts,164,1712.5,1728.5
+1512764,2026-02-25,New Zealand,Sri Lanka,"R Premadasa Stadium, Colombo",Colombo,ICC Men's T20 World Cup,Sri Lanka,field,New Zealand,61 runs,168,1676.3,1557.8
+1512766,2026-02-26,India,Zimbabwe,MA Chidambaram Stadium,Chennai,ICC Men's T20 World Cup,Zimbabwe,field,India,72 runs,256,1847.8,1605.4
+1512767,2026-02-27,New Zealand,England,"R Premadasa Stadium, Colombo",Colombo,ICC Men's T20 World Cup,New Zealand,bat,England,4 wkts,159,1684.4,1739.9
+1512768,2026-02-28,Pakistan,Sri Lanka,Pallekele International Cricket Stadium,Kandy,ICC Men's T20 World Cup,Sri Lanka,field,Pakistan,5 runs,212,1701.0,1549.8
+1512770,2026-03-01,West Indies,India,"Eden Gardens, Kolkata",Kolkata,ICC Men's T20 World Cup,India,field,India,5 wkts,195,1597.7,1852.6
+1512771,2026-03-04,South Africa,New Zealand,"Eden Gardens, Kolkata",Kolkata,ICC Men's T20 World Cup,New Zealand,field,New Zealand,9 wkts,169,1674.2,1674.3
+1512772,2026-03-05,India,England,"Wankhede Stadium, Mumbai",Mumbai,ICC Men's T20 World Cup,England,field,India,7 runs,253,1857.1,1750.0
+1512773,2026-03-08,India,New Zealand,"Narendra Modi Stadium, Ahmedabad",Ahmedabad,ICC Men's T20 World Cup,New Zealand,field,India,96 runs,255,1865.5,1686.3
+1491735,2026-03-15,New Zealand,South Africa,"Bay Oval, Mount Maunganui",Mount Maunganui,South Africa tour of New Zealand,New Zealand,bat,South Africa,7 wkts,91,1680.0,1662.2
+1491736,2026-03-17,New Zealand,South Africa,"Seddon Park, Hamilton",Hamilton,South Africa tour of New Zealand,South Africa,field,New Zealand,68 runs,175,1667.4,1674.8
+1491737,2026-03-20,South Africa,New Zealand,"Eden Park, Auckland",Auckland,South Africa tour of New Zealand,New Zealand,field,New Zealand,8 wkts,136,1662.6,1679.6
+1491738,2026-03-22,South Africa,New Zealand,"Hnry Stadium, Wellington",Wellington,South Africa tour of New Zealand,South Africa,bat,South Africa,19 runs,164,1651.1,1691.0
+1491739,2026-03-25,South Africa,New Zealand,"Hagley Oval, Christchurch",Christchurch,South Africa tour of New Zealand,New Zealand,field,South Africa,33 runs,187,1664.5,1677.6
+1528275,2026-04-27,New Zealand,Bangladesh,"Bir Sreshtho Flight Lieutenant Matiur Rahman Stadium, Chattogram",Chattogram,New Zealand tour of Bangladesh,Bangladesh,field,Bangladesh,6 wkts,182,1665.2,1546.7
+1528277,2026-05-02,Bangladesh,New Zealand,"Shere Bangla National Stadium, Mirpur",Dhaka,New Zealand tour of Bangladesh,New Zealand,field,New Zealand,6 wkts,102,1562.6,1649.3
+1532483,2026-06-17,Bangladesh,Australia,"Bir Sreshtho Flight Lieutenant Matiur Rahman Stadium, Chattogram",Chattogram,Australia tour of Bangladesh,Bangladesh,bat,Australia,4 wkts,131,1553.5,1703.0
+1532484,2026-06-19,Australia,Bangladesh,"Bir Sreshtho Flight Lieutenant Matiur Rahman Stadium, Chattogram",Chattogram,Australia tour of Bangladesh,Australia,bat,Australia,7 runs,196,1710.1,1546.4
+1532485,2026-06-21,Bangladesh,Australia,"Bir Sreshtho Flight Lieutenant Matiur Rahman Stadium, Chattogram",Chattogram,Australia tour of Bangladesh,Bangladesh,bat,Australia,7 wkts,109,1539.7,1716.9
+1528548,2026-06-26,Ireland,India,"Civil Service Cricket Club, Stormont, Belfast",Belfast,India tour of Ireland,India,field,Ireland,34 runs,182,1522.9,1871.8
+1528549,2026-06-28,Ireland,India,"Civil Service Cricket Club, Stormont, Belfast",Belfast,India tour of Ireland,India,field,Ireland,1 runs,154,1544.0,1850.6
+1496574,2026-07-01,India,England,"Riverside Ground, Chester-le-Street",Chester-le-Street,India tour of England,India,bat,,no result,189,1830.1,1741.6
+1496575,2026-07-04,India,England,Old Trafford,Manchester,India tour of England,India,bat,England,4 wkts,190,1830.1,1741.6
+1496576,2026-07-07,England,India,Trent Bridge,Nottingham,India tour of England,India,field,England,125 runs,201,1756.6,1815.1
+1496577,2026-07-09,India,England,"County Ground, Bristol",Bristol,India tour of England,India,bat,England,9 wkts,158,1801.1,1770.6
+1496578,2026-07-11,England,India,"The Rose Bowl, Southampton",Southampton,India tour of England,India,field,England,56 runs,257,1783.7,1788.1
+1530060,2026-07-23,Zimbabwe,India,Harare Sports Club,Harare,India tour of Zimbabwe,India,field,India,7 wkts,125,1572.6,1775.9
+1530061,2026-07-25,India,Zimbabwe,Harare Sports Club,Harare,India tour of Zimbabwe,Zimbabwe,field,India,90 runs,219,1781.6,1566.9
+1530062,2026-07-26,India,Zimbabwe,Harare Sports Club,Harare,India tour of Zimbabwe,India,bat,India,35 runs,192,1787.0,1561.5
+1496585,2026-09-15,England,Sri Lanka,"The Rose Bowl, Southampton",Southampton,Sri Lanka tour of England,Sri Lanka,field,England,119 runs,254,1795.8,1536.3
+1496586,2026-09-17,Sri Lanka,England,"Sophia Gardens, Cardiff",Cardiff,Sri Lanka tour of England,England,field,England,6 wkts,145,1531.9,1800.2
+1496587,2026-09-19,Sri Lanka,England,Old Trafford,Manchester,Sri Lanka tour of England,England,field,England,8 wkts,124,1527.7,1804.4
+1552859,2026-09-22,India,Japan,Sano International Cricket Ground,Sano,India tour of Japan,India,bat,India,2 runs,32,1792.2,1606.6
+1552776,2026-10-01,Bangladesh,Pakistan,Korogi Sports Park,Nisshin,Asian Games Men's Cricket Competition,Pakistan,field,Pakistan,6 wkts,111,1551.6,1708.1
+1552777,2026-10-01,India,Sri Lanka,Korogi Sports Park,Nisshin,Asian Games Men's Cricket Competition,Sri Lanka,field,India,124 runs,169,1798.3,1523.6
+1552779,2026-10-03,India,Pakistan,Korogi Sports Park,Nisshin,Asian Games Men's Cricket Competition,India,bat,India,19 runs,211,1802.4,1715.1
+1529230,2026-10-06,West Indies,India,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Lucknow,West Indies tour of India,India,field,India,8 wkts,171,1599.6,1811.4
+1529231,2026-10-09,India,West Indies,"JSCA International Stadium Complex, Ranchi",Ranchi,West Indies tour of India,West Indies,field,West Indies,6 wkts,249,1816.9,1594.1
+1550708,2026-10-09,Sri Lanka,Pakistan,Rawalpindi Cricket Stadium,Rawalpindi,Sri Lanka tour of Pakistan,Sri Lanka,bat,Pakistan,4 wkts,182,1532.4,1706.0
+1529232,2026-10-11,India,West Indies,"Holkar Cricket Stadium, Indore",Indore,West Indies tour of India,West Indies,field,India,14 runs,223,1798.1,1612.9
+1550709,2026-10-11,Pakistan,Sri Lanka,Rawalpindi Cricket Stadium,Rawalpindi,Sri Lanka tour of Pakistan,Sri Lanka,field,Pakistan,82 runs,215,1712.5,1525.9
+1550710,2026-10-13,Pakistan,Sri Lanka,Rawalpindi Cricket Stadium,Rawalpindi,Sri Lanka tour of Pakistan,Sri Lanka,field,Sri Lanka,8 wkts,168,1718.6,1519.8
+1529233,2026-10-14,West Indies,India,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,West Indies tour of India,India,field,West Indies,24 runs,247,1606.7,1804.3
+1529234,2026-10-17,India,West Indies,"M Chinnaswamy Stadium, Bengaluru",Bengaluru,West Indies tour of India,West Indies,field,,no result,118,1786.1,1624.9
+1539432,2026-10-22,New Zealand,India,"Hagley Oval, Christchurch",Christchurch,India tour of New Zealand,India,field,India,4 wkts,225,1658.3,1786.1
+1539433,2026-10-24,New Zealand,India,"Hagley Oval, Christchurch",Christchurch,India tour of New Zealand,India,field,India,4 wkts,180,1650.5,1793.9
+1539434,2026-10-27,New Zealand,India,"Hnry Stadium, Wellington",Wellington,India tour of New Zealand,India,field,India,6 wkts,198,1643.2,1801.2
+1539435,2026-10-30,New Zealand,India,"Eden Park, Auckland",Auckland,India tour of New Zealand,India,field,New Zealand,87 runs,259,1636.3,1808.1
+1539436,2026-11-01,India,New Zealand,"Seddon Park, Hamilton",Hamilton,India tour of New Zealand,New Zealand,field,New Zealand,7 wkts,191,1790.6,1653.8
+1528706,2026-11-21,England,Australia,Melbourne Cricket Ground,Melbourne,England tour of Australia,Australia,field,Australia,3 wkts,187,1808.5,1723.2
+1528707,2026-11-24,Australia,England,"People First Stadium, Carrara",Carrara,England tour of Australia,Australia,bat,England,8 wkts,184,1738.1,1793.6
+1528708,2026-11-27,Australia,England,Brisbane Cricket Ground,Brisbane,England tour of Australia,England,field,England,7 wkts,108,1728.0,1803.7
+1528709,2026-11-29,England,Australia,Sydney Cricket Ground,Sydney,England tour of Australia,England,bat,England,7 runs,181,1813.1,1718.6
+1528710,2026-12-02,Australia,England,"Manuka Oval, Canberra",Canberra,England tour of Australia,Australia,bat,Australia,33 runs,164,1709.8,1821.9

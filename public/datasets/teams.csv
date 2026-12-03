@@ -1,0 +1,9 @@
+id,name,short_name,country,accent,flag,t20i_rating
+team-ind,India,IND,India,#1e6fd9,🇮🇳,268
+team-eng,England,ENG,England,#2fb37a,🏴󠁧󠁢󠁥󠁮󠁧󠁿,268
+team-aus,Australia,AUS,Australia,#f6c445,🇦🇺,260
+team-nz,New Zealand,NZ,New Zealand,#1f2a33,🇳🇿,247
+team-sa,South Africa,SA,South Africa,#007a4d,🇿🇦,243
+team-wi,West Indies,WI,West Indies,#7b002c,🏝️,238
+team-pak,Pakistan,PAK,Pakistan,#0f8a4d,🇵🇰,232
+team-sl,Sri Lanka,SL,Sri Lanka,#0c2340,🇱🇰,228

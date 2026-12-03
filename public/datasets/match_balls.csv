@@ -1,0 +1,11 @@
+id,match_id,innings_number,over_number,ball_number,batter_id,batter_name,bowler_id,bowler_name,runs_off_bat,extra_runs,extra_type,is_wicket,wicket_type,commentary
+b-1,match-1,1,15,6,player-ind-1,Suryakumar Yadav,player-aus-9,Pat Cummins,6,0,,false,,"15.6 Pat Cummins to Suryakumar Yadav, SIX! Whipped over fine leg with supreme timing, clears the ropes with ease!"
+b-2,match-1,1,16,1,player-ind-2,Hardik Pandya,player-aus-11,Adam Zampa,1,0,,false,,"16.1 Adam Zampa to Hardik Pandya, 1 run, pushed down to long-on for an easy single."
+b-3,match-1,1,16,2,player-ind-1,Suryakumar Yadav,player-aus-11,Adam Zampa,4,0,,false,,"16.2 Adam Zampa to Suryakumar Yadav, FOUR! Sweeps hard through square leg, beats the diving fielder in the deep!"
+b-4,match-1,1,16,3,player-ind-1,Suryakumar Yadav,player-aus-11,Adam Zampa,2,0,,false,,"16.3 Adam Zampa to Suryakumar Yadav, 2 runs, clipped into the pocket between deep midwicket and long on."
+b-5,match-1,1,16,4,player-ind-1,Suryakumar Yadav,player-aus-11,Adam Zampa,6,0,,false,,"16.4 Adam Zampa to Suryakumar Yadav, SIX! Stepped out and launched over wide long-off into the upper tier!"
+b-6,match-1,1,16,5,player-ind-1,Suryakumar Yadav,player-aus-11,Adam Zampa,1,0,,false,,"16.5 Adam Zampa to Suryakumar Yadav, 1 run, driven firmly down to long-off."
+b-7,match-1,1,16,6,player-ind-2,Hardik Pandya,player-aus-11,Adam Zampa,0,0,,true,caught,"16.6 Adam Zampa to Hardik Pandya, OUT! Slog sweeps but gets a top edge, caught easily at short third man!"
+b-8,match-3,1,19,5,player-ind-1,Suryakumar Yadav,player-eng-8,Jofra Archer,4,0,,false,,"19.5 Jofra Archer to Suryakumar Yadav, FOUR! Slices the wide yorker past backward point to the fence."
+b-9,match-3,1,19,6,player-ind-1,Suryakumar Yadav,player-eng-8,Jofra Archer,6,0,,false,,"19.6 Jofra Archer to Suryakumar Yadav, SIX! Ramp shot over third man, magnificent execution!"
+b-10,match-3,2,18,4,player-eng-2,Jos Buttler,player-ind-3,Jasprit Bumrah,0,0,,true,bowled,"18.4 Jasprit Bumrah to Jos Buttler, OUT! Clean bowled! Inswinging yorker at 145 kph shatters the base of leg stump!"

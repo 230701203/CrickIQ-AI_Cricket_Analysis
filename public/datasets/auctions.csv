@@ -1,0 +1,9 @@
+id,auction_name,player_id,player_name,country,role,base_price,predicted_value,sold_price,is_bought
+ap-1,Premier T20 Mega Auction 2026,player-ind-1,Suryakumar Yadav,India,batter,2.0,16.5,18.0,true
+ap-2,Premier T20 Mega Auction 2026,player-ind-2,Hardik Pandya,India,all-rounder,2.0,15.0,15.5,true
+ap-3,Premier T20 Mega Auction 2026,player-ind-3,Jasprit Bumrah,India,bowler,2.0,17.2,17.5,true
+ap-4,Premier T20 Mega Auction 2026,player-ind-14,Shivam Dube,India,all-rounder,2.0,14.8,,false
+ap-5,Premier T20 Mega Auction 2026,player-aus-1,Travis Head,Australia,batter,2.0,14.0,,false
+ap-6,Premier T20 Mega Auction 2026,player-eng-2,Jos Buttler,England,wicketkeeper,2.0,15.8,16.0,true
+ap-7,Premier T20 Mega Auction 2026,player-sa-1,Heinrich Klaasen,South Africa,wicketkeeper,2.0,16.2,17.0,true
+ap-8,Premier T20 Mega Auction 2026,player-wi-2,Andre Russell,West Indies,all-rounder,2.0,14.5,,false

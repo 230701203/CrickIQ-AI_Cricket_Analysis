@@ -1,0 +1,201 @@
+id,team_code,name,country,role,batting_style,bowling_style,dob,is_captain,mat,inns,runs,bf,hs,f50,f100,wkts,bb,rc,best,ct
+player-ind-1,IND,Suryakumar Yadav,India,batter,Right-hand bat,,1990-09-14,true,58,55,1704,1064,117,13,3,0,0,0,-,24
+player-ind-2,IND,Hardik Pandya,India,all-rounder,Right-hand bat,Right-arm fast-medium,1993-10-11,false,46,38,668,470,71,2,0,44,780,1010,4/16,15
+player-ind-3,IND,Jasprit Bumrah,India,bowler,Right-hand bat,Right-arm fast,1993-12-06,false,26,5,12,16,4,0,0,38,570,600,3/7,5
+player-ind-4,IND,Rishabh Pant,India,wicketkeeper,Left-hand bat,,1997-10-04,false,28,25,455,335,53,1,0,0,0,0,-,18
+player-ind-5,IND,Shubman Gill,India,batter,Right-hand bat,,1999-09-08,false,32,30,921,610,126,6,1,0,0,0,-,11
+player-ind-6,IND,Yashasvi Jaiswal,India,batter,Left-hand bat,,2001-12-28,false,23,22,723,441,100,4,1,0,0,0,-,7
+player-ind-7,IND,Abhishek Sharma,India,batter,Left-hand bat,Left-arm orthodox,2000-09-04,false,21,21,635,320,100,3,2,3,90,140,1/8,6
+player-ind-8,IND,Tilak Varma,India,batter,Left-hand bat,Right-arm offbreak,2002-11-08,false,25,23,749,505,120,4,2,0,0,0,-,8
+player-ind-9,IND,Sanju Samson,India,wicketkeeper,Right-hand bat,,1994-11-11,false,26,24,610,398,111,1,3,0,0,0,-,14
+player-ind-10,IND,Axar Patel,India,all-rounder,Left-hand bat,Left-arm orthodox,1994-01-20,false,44,26,318,225,65,1,0,42,910,1030,3/9,12
+player-ind-11,IND,Kuldeep Yadav,India,bowler,Left-hand bat,Left-arm wrist-spin,1994-12-14,false,25,4,15,20,6,0,0,39,540,540,5/17,4
+player-ind-12,IND,Arshdeep Singh,India,bowler,Left-hand bat,Left-arm fast-medium,1999-02-05,false,48,6,20,25,9,0,0,72,1010,1330,4/9,9
+player-ind-13,IND,Ravi Bishnoi,India,bowler,Right-hand bat,Right-arm legbreak,2000-09-05,false,32,3,8,12,5,0,0,42,690,780,4/16,5
+player-ind-14,IND,Shivam Dube,India,all-rounder,Left-hand bat,Right-arm medium,1993-06-26,false,22,19,321,215,54,1,0,8,180,240,2/15,4
+player-ind-15,IND,Rohit Sharma,India,batter,Right-hand bat,Right-arm offbreak,1987-04-30,false,34,33,980,680,121,6,1,0,0,0,-,16
+player-ind-16,IND,Virat Kohli,India,batter,Right-hand bat,Right-arm medium,1988-11-05,false,30,28,960,710,122,8,1,0,0,0,-,18
+player-ind-17,IND,KL Rahul,India,wicketkeeper,Right-hand bat,,1992-04-18,false,24,22,680,490,73,5,0,0,0,0,-,14
+player-ind-18,IND,Mohammed Siraj,India,bowler,Right-hand bat,Right-arm fast,1994-03-13,false,18,3,8,10,5,0,0,22,380,490,4/17,4
+player-ind-19,IND,Mohammed Shami,India,bowler,Right-hand bat,Right-arm fast,1990-09-03,false,15,2,5,6,3,0,0,20,320,440,3/15,3
+player-ind-20,IND,Rinku Singh,India,batter,Left-hand bat,Right-arm offbreak,1997-10-12,false,26,21,490,280,69,3,0,2,30,35,2/7,12
+player-ind-21,IND,Washington Sundar,India,all-rounder,Left-hand bat,Right-arm offbreak,1999-10-05,false,28,16,210,155,50,1,0,26,550,620,3/15,8
+player-ind-22,IND,Varun Chakaravarthy,India,bowler,Right-hand bat,Right-arm legbreak,1991-08-29,false,16,2,4,5,2,0,0,25,360,390,5/17,3
+player-ind-23,IND,Harshit Rana,India,bowler,Right-hand bat,Right-arm fast,2001-12-22,false,12,2,6,8,4,0,0,16,260,360,3/24,3
+player-ind-24,IND,Nitish Kumar Reddy,India,all-rounder,Right-hand bat,Right-arm medium-fast,2003-05-26,false,10,7,185,125,74,1,0,5,150,210,2/23,4
+player-ind-25,IND,Jitesh Sharma,India,wicketkeeper,Right-hand bat,,1993-10-22,false,14,11,180,115,35,0,0,0,0,0,-,10
+player-aus-1,AUS,Travis Head,Australia,batter,Left-hand bat,Right-arm offbreak,1993-12-29,false,34,33,1010,610,102,6,1,4,120,180,1/14,12
+player-aus-2,AUS,Mitchell Marsh,Australia,all-rounder,Right-hand bat,Right-arm fast-medium,1991-10-20,true,32,30,760,540,71,4,0,10,220,300,2/12,10
+player-aus-3,AUS,Glenn Maxwell,Australia,all-rounder,Right-hand bat,Right-arm offbreak,1988-10-14,false,41,37,900,540,120,3,2,22,540,700,3/10,18
+player-aus-4,AUS,Josh Inglis,Australia,wicketkeeper,Right-hand bat,,1995-03-04,false,29,27,640,410,110,3,1,0,0,0,-,22
+player-aus-5,AUS,Tim David,Australia,batter,Right-hand bat,Right-arm offbreak,1996-03-16,false,30,27,550,330,83,2,0,3,90,130,1/12,9
+player-aus-6,AUS,Marcus Stoinis,Australia,all-rounder,Right-hand bat,Right-arm fast-medium,1989-08-16,false,33,30,700,450,61,3,0,20,420,590,3/19,11
+player-aus-7,AUS,Matthew Short,Australia,batter,Right-hand bat,Right-arm offbreak,1996-01-25,false,21,20,430,300,66,2,0,7,180,240,2/21,6
+player-aus-8,AUS,Cameron Green,Australia,all-rounder,Right-hand bat,Right-arm fast-medium,1999-06-03,false,18,15,300,205,61,1,0,9,240,330,2/24,5
+player-aus-9,AUS,Pat Cummins,Australia,bowler,Right-hand bat,Right-arm fast,1993-05-06,false,21,8,60,50,17,0,0,25,420,560,3/12,5
+player-aus-10,AUS,Josh Hazlewood,Australia,bowler,Left-hand bat,Right-arm fast-medium,1991-01-08,false,26,5,12,14,5,0,0,36,570,660,4/12,4
+player-aus-11,AUS,Adam Zampa,Australia,bowler,Right-hand bat,Right-arm legbreak,1992-03-31,false,33,4,10,15,5,0,0,45,720,830,4/12,7
+player-aus-12,AUS,Nathan Ellis,Australia,bowler,Right-hand bat,Right-arm fast-medium,1994-09-22,false,27,6,25,22,9,0,0,35,570,720,3/20,5
+player-aus-13,AUS,David Warner,Australia,batter,Left-hand bat,Right-arm legbreak,1986-10-27,false,35,35,950,670,89,7,0,0,0,0,-,15
+player-aus-14,AUS,Steven Smith,Australia,batter,Right-hand bat,Right-arm legbreak,1989-06-02,false,22,20,520,400,63,3,0,0,0,0,-,11
+player-aus-15,AUS,Mitchell Starc,Australia,bowler,Left-hand bat,Left-arm fast,1990-01-30,false,24,7,40,35,13,0,0,32,510,710,3/20,6
+player-aus-16,AUS,Sean Abbott,Australia,all-rounder,Right-hand bat,Right-arm fast-medium,1992-02-29,false,20,11,130,95,32,0,0,26,410,580,3/22,7
+player-aus-17,AUS,Spencer Johnson,Australia,bowler,Left-hand bat,Left-arm fast,1995-12-16,false,14,2,5,8,4,0,0,19,300,380,5/26,3
+player-aus-18,AUS,Xavier Bartlett,Australia,bowler,Right-hand bat,Right-arm fast-medium,1998-12-17,false,12,3,15,14,10,0,0,18,260,340,4/17,4
+player-aus-19,AUS,Aaron Hardie,Australia,all-rounder,Right-hand bat,Right-arm medium-fast,1999-01-07,false,16,13,220,160,47,0,0,12,240,330,2/18,6
+player-aus-20,AUS,Ashton Agar,Australia,all-rounder,Left-hand bat,Left-arm orthodox,1993-10-14,false,20,12,120,110,29,0,0,22,420,480,3/14,8
+player-aus-21,AUS,Alex Carey,Australia,wicketkeeper,Left-hand bat,,1991-08-27,false,18,14,280,220,45,0,0,0,0,0,-,15
+player-aus-22,AUS,Matthew Wade,Australia,wicketkeeper,Left-hand bat,Right-arm medium,1987-12-26,false,25,19,360,250,43,0,0,0,0,0,-,17
+player-aus-23,AUS,Tanveer Sangha,Australia,bowler,Right-hand bat,Right-arm legbreak,2001-11-26,false,11,1,2,4,2,0,0,15,240,300,4/31,2
+player-aus-24,AUS,Cooper Connolly,Australia,all-rounder,Left-hand bat,Left-arm orthodox,2003-08-22,false,8,6,110,80,35,0,0,5,90,115,2/17,3
+player-aus-25,AUS,Jake Fraser-McGurk,Australia,batter,Right-hand bat,Right-arm legbreak,2002-04-11,false,15,15,380,220,84,3,0,0,0,0,-,5
+player-eng-1,ENG,Phil Salt,England,batter,Right-hand bat,Right-arm medium,1996-08-28,false,35,34,1040,620,119,5,3,0,0,0,-,13
+player-eng-2,ENG,Jos Buttler,England,wicketkeeper,Right-hand bat,,1990-09-08,true,38,36,1080,720,101,8,1,0,0,0,-,25
+player-eng-3,ENG,Will Jacks,England,all-rounder,Right-hand bat,Right-arm offbreak,1998-11-21,false,24,22,520,340,68,3,0,12,290,390,3/29,8
+player-eng-4,ENG,Harry Brook,England,batter,Right-hand bat,Right-arm medium,1999-02-22,false,30,28,720,470,81,5,0,0,0,0,-,12
+player-eng-5,ENG,Liam Livingstone,England,all-rounder,Right-hand bat,Right-arm legbreak,1993-08-04,false,32,28,560,340,87,2,0,18,430,600,3/26,9
+player-eng-6,ENG,Jacob Bethell,England,all-rounder,Left-hand bat,Left-arm orthodox,2003-10-23,false,16,14,300,190,58,1,0,6,150,200,2/20,5
+player-eng-7,ENG,Sam Curran,England,all-rounder,Left-hand bat,Left-arm fast-medium,1998-06-03,false,29,20,290,215,35,0,0,26,510,680,3/28,7
+player-eng-8,ENG,Jofra Archer,England,bowler,Right-hand bat,Right-arm fast,1995-04-01,false,22,5,20,18,7,0,0,28,450,570,3/25,4
+player-eng-9,ENG,Adil Rashid,England,bowler,Right-hand bat,Right-arm legbreak,1988-02-17,false,36,6,18,20,6,0,0,44,780,860,4/2,6
+player-eng-10,ENG,Mark Wood,England,bowler,Right-hand bat,Right-arm fast,1990-01-11,false,20,4,14,12,6,0,0,26,400,520,3/24,3
+player-eng-11,ENG,Reece Topley,England,bowler,Right-hand bat,Left-arm fast-medium,1994-02-21,false,24,4,8,10,4,0,0,32,480,610,3/22,3
+player-eng-12,ENG,Brydon Carse,England,bowler,Right-hand bat,Right-arm fast,1995-07-31,false,15,7,55,42,20,0,0,17,290,400,3/23,3
+player-eng-13,ENG,Jonny Bairstow,England,wicketkeeper,Right-hand bat,,1989-09-26,false,28,26,650,460,86,4,0,0,0,0,-,18
+player-eng-14,ENG,Moeen Ali,England,all-rounder,Left-hand bat,Right-arm offbreak,1987-06-18,false,32,25,440,310,51,1,0,20,410,560,3/24,11
+player-eng-15,ENG,Ben Stokes,England,all-rounder,Left-hand bat,Right-arm fast-medium,1991-06-04,false,16,14,320,245,52,1,0,14,260,350,2/17,7
+player-eng-16,ENG,Chris Jordan,England,bowler,Right-hand bat,Right-arm fast-medium,1988-10-04,false,28,14,120,85,27,0,0,34,540,780,4/12,15
+player-eng-17,ENG,Gus Atkinson,England,bowler,Right-hand bat,Right-arm fast,1998-01-19,false,12,3,18,15,8,0,0,16,250,340,4/20,4
+player-eng-18,ENG,Dan Lawrence,England,batter,Right-hand bat,Right-arm offbreak,1997-07-12,false,14,13,280,200,54,1,0,5,110,150,2/21,5
+player-eng-19,ENG,Jamie Smith,England,wicketkeeper,Right-hand bat,,2000-07-12,false,10,9,230,150,48,0,0,0,0,0,-,10
+player-eng-20,ENG,Saqib Mahmood,England,bowler,Right-hand bat,Right-arm fast-medium,1997-02-25,false,14,2,6,8,4,0,0,20,290,390,4/34,3
+player-eng-21,ENG,Tom Banton,England,batter,Right-hand bat,,1998-11-11,false,16,16,370,250,71,2,0,0,0,0,-,6
+player-eng-22,ENG,Rehan Ahmed,England,bowler,Right-hand bat,Right-arm legbreak,2004-08-13,false,11,4,35,28,18,0,0,15,230,290,3/27,4
+player-eng-23,ENG,Luke Wood,England,bowler,Left-hand bat,Left-arm fast,1995-10-22,false,10,2,8,7,5,0,0,13,220,310,3/24,2
+player-eng-24,ENG,John Turner,England,bowler,Right-hand bat,Right-arm fast,2001-04-10,false,8,1,2,3,2,0,0,11,180,240,2/19,2
+player-eng-25,ENG,Jordan Cox,England,wicketkeeper,Right-hand bat,,2000-10-21,false,9,8,160,115,38,0,0,0,0,0,-,7
+player-sa-1,SA,Heinrich Klaasen,South Africa,wicketkeeper,Right-hand bat,Right-arm offbreak,1991-07-30,false,42,39,910,530,81,5,0,0,0,0,-,20
+player-sa-2,SA,Kagiso Rabada,South Africa,bowler,Left-hand bat,Right-arm fast,1995-05-25,false,38,8,45,35,14,0,0,49,810,1050,3/20,8
+player-sa-3,SA,Aiden Markram,South Africa,all-rounder,Right-hand bat,Right-arm offbreak,1994-10-04,true,40,38,1020,700,70,6,0,12,280,360,2/15,16
+player-sa-4,SA,Anrich Nortje,South Africa,bowler,Right-hand bat,Right-arm fast,1993-11-16,false,32,4,10,12,4,0,0,42,660,820,4/10,5
+player-sa-5,SA,David Miller,South Africa,batter,Left-hand bat,Right-arm offbreak,1989-06-10,false,42,37,890,610,106,4,1,0,0,0,-,19
+player-sa-6,SA,Quinton de Kock,South Africa,wicketkeeper,Left-hand bat,,1992-12-17,false,36,36,940,650,88,6,0,0,0,0,-,24
+player-sa-7,SA,Tristan Stubbs,South Africa,batter,Right-hand bat,Right-arm offbreak,2000-08-14,false,30,27,580,370,72,3,0,4,90,130,1/10,14
+player-sa-8,SA,Marco Jansen,South Africa,all-rounder,Right-hand bat,Left-arm fast,2000-05-01,false,28,18,240,160,41,0,0,32,580,810,3/16,10
+player-sa-9,SA,Keshav Maharaj,South Africa,bowler,Right-hand bat,Left-arm orthodox,1990-02-07,false,34,8,40,42,15,0,0,38,710,810,3/21,7
+player-sa-10,SA,Tabraiz Shamsi,South Africa,bowler,Right-hand bat,Left-arm wrist-spin,1990-02-18,false,31,4,8,12,4,0,0,40,640,770,5/24,5
+player-sa-11,SA,Lungi Ngidi,South Africa,bowler,Right-hand bat,Right-arm fast,1996-03-29,false,26,4,9,11,4,0,0,34,510,720,4/19,5
+player-sa-12,SA,Reeza Hendricks,South Africa,batter,Right-hand bat,Right-arm medium-fast,1989-08-14,false,35,35,920,690,87,7,0,0,0,0,-,11
+player-sa-13,SA,Ryan Rickelton,South Africa,wicketkeeper,Left-hand bat,,1996-07-11,false,16,15,330,235,62,2,0,0,0,0,-,10
+player-sa-14,SA,Ottneil Baartman,South Africa,bowler,Right-hand bat,Right-arm medium-fast,1993-03-18,false,14,2,4,6,3,0,0,22,280,340,4/11,3
+player-sa-15,SA,Gerald Coetzee,South Africa,bowler,Right-hand bat,Right-arm fast,2000-10-02,false,18,8,85,65,25,0,0,25,370,530,4/32,5
+player-sa-16,SA,Bjorn Fortuin,South Africa,bowler,Right-hand bat,Left-arm orthodox,1994-10-21,false,18,5,28,30,11,0,0,20,360,420,3/16,6
+player-sa-17,SA,Patrick Kruger,South Africa,all-rounder,Right-hand bat,Right-arm medium-fast,1995-02-03,false,11,8,140,95,42,0,0,8,180,250,3/27,4
+player-sa-18,SA,Nandre Burger,South Africa,bowler,Left-hand bat,Left-arm fast,1995-08-11,false,10,2,5,6,3,0,0,14,210,290,3/24,2
+player-sa-19,SA,Wiaan Mulder,South Africa,all-rounder,Right-hand bat,Right-arm medium,1998-02-19,false,15,11,160,125,36,0,0,10,200,270,2/16,5
+player-sa-20,SA,Matthew Breetzke,South Africa,batter,Right-hand bat,,1998-11-03,false,12,11,260,185,51,1,0,0,0,0,-,5
+player-sa-21,SA,Rassie van der Dussen,South Africa,batter,Right-hand bat,Right-arm legbreak,1989-02-07,false,26,24,640,490,75,4,0,0,0,0,-,10
+player-sa-22,SA,Lizaad Williams,South Africa,bowler,Right-hand bat,Right-arm fast-medium,1993-10-01,false,15,3,8,10,4,0,0,21,310,430,3/28,3
+player-sa-23,SA,Kwena Maphaka,South Africa,bowler,Left-hand bat,Left-arm fast,2006-04-08,false,8,1,2,4,2,0,0,10,160,220,2/22,1
+player-sa-24,SA,Andile Simelane,South Africa,all-rounder,Right-hand bat,Right-arm medium-fast,2003-06-14,false,8,6,90,60,32,0,0,7,130,180,2/19,2
+player-sa-25,SA,Donovan Ferreira,South Africa,all-rounder,Right-hand bat,Right-arm offbreak,1998-07-21,false,10,8,170,105,48,0,0,4,80,110,1/12,5
+player-pak-1,PAK,Babar Azam,Pakistan,batter,Right-hand bat,Right-arm offbreak,1994-10-15,false,45,43,1240,940,79,10,0,0,0,0,-,15
+player-pak-2,PAK,Mohammad Rizwan,Pakistan,wicketkeeper,Right-hand bat,,1992-06-01,false,40,39,1180,880,88,9,0,0,0,0,-,28
+player-pak-3,PAK,Fakhar Zaman,Pakistan,batter,Left-hand bat,Left-arm orthodox,1990-04-10,false,28,27,620,420,74,3,0,0,0,0,-,9
+player-pak-4,PAK,Saim Ayub,Pakistan,batter,Left-hand bat,Right-arm offbreak,2002-05-05,false,27,26,560,390,98,3,0,8,180,250,2/16,7
+player-pak-5,PAK,Salman Ali Agha,Pakistan,all-rounder,Right-hand bat,Right-arm offbreak,1993-11-23,true,30,27,600,430,64,3,0,14,320,420,2/17,9
+player-pak-6,PAK,Usman Khan,Pakistan,wicketkeeper,Right-hand bat,Right-arm offbreak,1995-10-05,false,14,13,290,190,60,1,0,0,0,0,-,8
+player-pak-7,PAK,Iftikhar Ahmed,Pakistan,all-rounder,Right-hand bat,Right-arm offbreak,1990-09-03,false,26,23,450,300,60,2,0,10,240,320,2/22,7
+player-pak-8,PAK,Shadab Khan,Pakistan,all-rounder,Right-hand bat,Right-arm legbreak,1998-10-04,false,38,25,330,230,40,0,0,42,780,910,4/8,12
+player-pak-9,PAK,Shaheen Shah Afridi,Pakistan,bowler,Left-hand bat,Left-arm fast,2000-04-06,false,36,10,90,70,20,0,0,52,780,960,4/22,6
+player-pak-10,PAK,Haris Rauf,Pakistan,bowler,Right-hand bat,Right-arm fast,1993-11-07,false,32,5,25,20,9,0,0,45,690,900,4/18,5
+player-pak-11,PAK,Naseem Shah,Pakistan,bowler,Right-hand bat,Right-arm fast,2003-02-15,false,22,6,40,32,15,0,0,26,420,540,3/18,4
+player-pak-12,PAK,Abrar Ahmed,Pakistan,bowler,Right-hand bat,Right-arm legbreak,1998-10-04,false,18,3,6,8,3,0,0,24,390,450,4/26,3
+player-pak-13,PAK,Mohammad Haris,Pakistan,wicketkeeper,Right-hand bat,Right-arm offbreak,2001-03-30,false,16,15,280,195,45,0,0,0,0,0,-,9
+player-pak-14,PAK,Imad Wasim,Pakistan,all-rounder,Left-hand bat,Left-arm orthodox,1988-12-18,false,26,17,210,165,35,0,0,26,520,580,3/18,8
+player-pak-15,PAK,Mohammad Amir,Pakistan,bowler,Left-hand bat,Left-arm fast,1992-04-13,false,18,3,12,14,6,0,0,23,390,490,3/16,4
+player-pak-16,PAK,Abbas Afridi,Pakistan,bowler,Right-hand bat,Right-arm fast-medium,2001-04-05,false,16,6,50,40,22,0,0,24,330,470,3/20,5
+player-pak-17,PAK,Azam Khan,Pakistan,wicketkeeper,Right-hand bat,,1998-08-10,false,14,12,160,110,30,0,0,0,0,0,-,8
+player-pak-18,PAK,Irfan Khan Niazi,Pakistan,batter,Right-hand bat,Right-arm medium,2002-12-28,false,12,10,190,140,45,0,0,0,0,0,-,6
+player-pak-19,PAK,Arafat Minhas,Pakistan,all-rounder,Left-hand bat,Left-arm orthodox,2005-01-02,false,9,6,95,75,34,0,0,8,150,190,2/14,3
+player-pak-20,PAK,Sahibzada Farhan,Pakistan,batter,Right-hand bat,,1996-03-06,false,11,11,220,165,46,0,0,0,0,0,-,4
+player-pak-21,PAK,Zaman Khan,Pakistan,bowler,Right-hand bat,Right-arm fast,2001-09-10,false,12,2,5,7,3,0,0,16,240,330,3/24,2
+player-pak-22,PAK,Mohammad Ali,Pakistan,bowler,Right-hand bat,Right-arm fast-medium,1992-11-01,false,8,1,2,4,2,0,0,10,160,220,2/21,2
+player-pak-23,PAK,Kamran Ghulam,Pakistan,batter,Right-hand bat,Left-arm orthodox,1995-10-10,false,10,9,180,140,42,0,0,3,60,80,1/15,4
+player-pak-24,PAK,Jahandad Khan,Pakistan,all-rounder,Right-hand bat,Left-arm fast-medium,2003-06-16,false,7,5,70,45,28,0,0,7,120,170,2/24,2
+player-pak-25,PAK,Sufiyan Muqeem,Pakistan,bowler,Left-hand bat,Left-arm wrist-spin,1999-11-15,false,8,1,2,3,2,0,0,13,170,210,3/20,2
+player-nz-1,NZ,Devon Conway,New Zealand,batter,Left-hand bat,Right-arm medium,1991-07-08,false,24,23,610,450,92,4,0,0,0,0,-,9
+player-nz-2,NZ,Finn Allen,New Zealand,batter,Right-hand bat,Right-arm offbreak,1999-04-22,false,28,27,780,440,137,4,1,0,0,0,-,10
+player-nz-3,NZ,Kane Williamson,New Zealand,batter,Right-hand bat,Right-arm offbreak,1990-08-08,false,26,25,640,470,73,4,0,0,0,0,-,12
+player-nz-4,NZ,Daryl Mitchell,New Zealand,all-rounder,Right-hand bat,Right-arm fast-medium,1991-05-20,false,33,31,780,540,72,4,0,12,270,370,2/19,13
+player-nz-5,NZ,Glenn Phillips,New Zealand,all-rounder,Right-hand bat,Right-arm offbreak,1996-12-06,false,36,33,830,540,104,5,1,14,300,400,3/23,24
+player-nz-6,NZ,Mark Chapman,New Zealand,batter,Left-hand bat,Left-arm orthodox,1994-06-27,false,30,28,650,440,84,3,0,4,110,150,1/17,9
+player-nz-7,NZ,Rachin Ravindra,New Zealand,all-rounder,Left-hand bat,Left-arm orthodox,1999-11-18,false,20,18,420,290,68,2,0,6,150,200,2/23,6
+player-nz-8,NZ,Mitchell Santner,New Zealand,all-rounder,Left-hand bat,Left-arm orthodox,1992-02-05,true,40,24,290,220,37,0,0,46,900,990,4/11,14
+player-nz-9,NZ,Lockie Ferguson,New Zealand,bowler,Right-hand bat,Right-arm fast,1991-06-13,false,26,5,18,16,8,0,0,34,540,690,5/21,4
+player-nz-10,NZ,Tim Southee,New Zealand,bowler,Right-hand bat,Right-arm fast-medium,1988-12-11,false,28,8,60,45,18,0,0,33,540,730,3/17,6
+player-nz-11,NZ,Matt Henry,New Zealand,bowler,Right-hand bat,Right-arm fast-medium,1991-12-14,false,20,4,15,14,7,0,0,26,420,540,3/20,4
+player-nz-12,NZ,Ish Sodhi,New Zealand,bowler,Right-hand bat,Right-arm legbreak,1992-10-31,false,30,5,20,22,8,0,0,36,630,760,4/28,5
+player-nz-13,NZ,Trent Boult,New Zealand,bowler,Right-hand bat,Left-arm fast-medium,1989-07-22,false,24,4,12,14,5,0,0,32,520,660,4/13,7
+player-nz-14,NZ,James Neesham,New Zealand,all-rounder,Left-hand bat,Right-arm medium-fast,1990-09-17,false,27,23,380,245,47,0,0,18,340,490,3/17,10
+player-nz-15,NZ,Michael Bracewell,New Zealand,all-rounder,Left-hand bat,Right-arm offbreak,1991-02-14,false,22,17,260,185,61,1,0,18,360,420,3/5,8
+player-nz-16,NZ,Tim Seifert,New Zealand,wicketkeeper,Right-hand bat,,1994-12-14,false,26,24,620,430,88,4,0,0,0,0,-,16
+player-nz-17,NZ,Tom Latham,New Zealand,wicketkeeper,Left-hand bat,Right-arm medium,1992-04-02,false,18,16,390,310,65,2,0,0,0,0,-,14
+player-nz-18,NZ,Will Young,New Zealand,batter,Right-hand bat,,1992-11-22,false,15,14,320,240,56,2,0,0,0,0,-,6
+player-nz-19,NZ,Adam Milne,New Zealand,bowler,Right-hand bat,Right-arm fast,1992-04-13,false,16,3,12,14,7,0,0,22,340,460,4/26,4
+player-nz-20,NZ,Ben Sears,New Zealand,bowler,Right-hand bat,Right-arm fast,1998-02-11,false,13,2,4,6,3,0,0,18,260,350,3/22,3
+player-nz-21,NZ,Jacob Duffy,New Zealand,bowler,Right-hand bat,Right-arm fast-medium,1994-08-02,false,14,2,6,8,4,0,0,19,280,380,4/33,4
+player-nz-22,NZ,Josh Clarkson,New Zealand,all-rounder,Right-hand bat,Right-arm medium-fast,1997-01-21,false,10,8,140,95,38,0,0,6,140,190,2/21,4
+player-nz-23,NZ,Cole McConchie,New Zealand,all-rounder,Right-hand bat,Right-arm offbreak,1992-01-12,false,12,9,130,105,31,0,0,8,180,230,2/15,5
+player-nz-24,NZ,Nathan Smith,New Zealand,all-rounder,Right-hand bat,Right-arm fast-medium,1998-07-15,false,8,6,85,60,29,0,0,9,150,200,2/18,3
+player-nz-25,NZ,Ajaz Patel,New Zealand,bowler,Left-hand bat,Left-arm orthodox,1988-10-21,false,10,2,6,8,4,0,0,12,210,260,3/18,3
+player-wi-1,WI,Nicholas Pooran,West Indies,wicketkeeper,Left-hand bat,Right-arm offbreak,1995-10-02,false,48,46,1320,840,98,9,0,0,0,0,-,26
+player-wi-2,WI,Andre Russell,West Indies,all-rounder,Right-hand bat,Right-arm fast,1988-04-29,false,35,30,580,310,51,2,0,28,490,690,3/19,14
+player-wi-3,WI,Akeal Hosein,West Indies,bowler,Left-hand bat,Left-arm orthodox,1993-04-25,false,44,12,90,75,18,0,0,45,920,1020,4/11,10
+player-wi-4,WI,Rovman Powell,West Indies,batter,Right-hand bat,Right-arm medium-fast,1993-07-23,true,42,38,880,590,107,5,1,5,110,160,2/14,18
+player-wi-5,WI,Shai Hope,West Indies,wicketkeeper,Right-hand bat,,1993-11-10,false,32,31,820,610,82,6,0,0,0,0,-,17
+player-wi-6,WI,Shimron Hetmyer,West Indies,batter,Left-hand bat,,1996-12-26,false,30,27,590,410,81,3,0,0,0,0,-,11
+player-wi-7,WI,Brandon King,West Indies,batter,Right-hand bat,,1994-12-16,false,38,38,1060,770,85,8,0,0,0,0,-,12
+player-wi-8,WI,Sherfane Rutherford,West Indies,batter,Left-hand bat,Right-arm fast-medium,1998-08-15,false,25,23,460,310,68,3,0,3,60,90,1/10,9
+player-wi-9,WI,Romario Shepherd,West Indies,all-rounder,Right-hand bat,Right-arm fast-medium,1994-11-26,false,36,26,380,240,44,0,0,38,620,910,4/31,12
+player-wi-10,WI,Alzarri Joseph,West Indies,bowler,Right-hand bat,Right-arm fast,1996-11-20,false,34,8,30,28,11,0,0,48,710,990,5/40,7
+player-wi-11,WI,Gudakesh Motie,West Indies,bowler,Left-hand bat,Left-arm orthodox,1995-03-29,false,24,6,35,32,15,0,0,31,490,570,3/22,6
+player-wi-12,WI,Jason Holder,West Indies,all-rounder,Right-hand bat,Right-arm fast-medium,1991-11-05,false,32,22,280,210,38,0,0,36,630,840,4/7,11
+player-wi-13,WI,Johnson Charles,West Indies,wicketkeeper,Right-hand bat,,1989-01-14,false,28,28,730,520,118,4,1,0,0,0,-,13
+player-wi-14,WI,Roston Chase,West Indies,all-rounder,Right-hand bat,Right-arm offbreak,1992-03-22,false,24,19,340,260,67,2,0,16,380,450,3/19,8
+player-wi-15,WI,Obed McCoy,West Indies,bowler,Left-hand bat,Left-arm fast-medium,1997-01-04,false,22,3,10,12,5,0,0,32,440,620,6/17,4
+player-wi-16,WI,Shamar Joseph,West Indies,bowler,Left-hand bat,Right-arm fast,1999-08-31,false,14,3,12,15,6,0,0,19,280,370,3/23,3
+player-wi-17,WI,Kyle Mayers,West Indies,all-rounder,Left-hand bat,Right-arm medium,1992-09-08,false,26,25,530,390,73,3,0,8,180,240,2/17,9
+player-wi-18,WI,Matthew Forde,West Indies,all-rounder,Right-hand bat,Right-arm fast-medium,2002-04-29,false,12,7,90,65,27,0,0,16,240,320,3/29,4
+player-wi-19,WI,Fabian Allen,West Indies,all-rounder,Right-hand bat,Left-arm orthodox,1995-05-07,false,18,12,170,115,34,0,0,16,310,390,2/18,10
+player-wi-20,WI,Evin Lewis,West Indies,batter,Left-hand bat,,1991-12-27,false,16,16,420,280,68,3,0,0,0,0,-,5
+player-wi-21,WI,Hayden Walsh Jr,West Indies,bowler,Left-hand bat,Right-arm legbreak,1992-04-23,false,15,3,14,18,7,0,0,18,300,390,3/23,4
+player-wi-22,WI,Terrance Hinds,West Indies,all-rounder,Right-hand bat,Right-arm fast-medium,1992-12-25,false,8,5,65,40,24,0,0,7,130,180,2/22,2
+player-wi-23,WI,Shamar Springer,West Indies,all-rounder,Right-hand bat,Right-arm medium-fast,1997-11-26,false,9,6,75,50,25,0,0,9,160,220,2/20,3
+player-wi-24,WI,Jayden Seales,West Indies,bowler,Left-hand bat,Right-arm fast-medium,2001-09-10,false,10,2,4,6,3,0,0,13,200,270,3/21,2
+player-wi-25,WI,Jewel Andrew,West Indies,wicketkeeper,Right-hand bat,,2006-12-07,false,7,6,120,85,38,0,0,0,0,0,-,6
+player-sl-1,SL,Charith Asalanka,Sri Lanka,batter,Left-hand bat,Right-arm offbreak,1997-06-29,true,44,41,1010,780,71,6,0,9,180,230,2/18,14
+player-sl-2,SL,Wanindu Hasaranga,Sri Lanka,all-rounder,Right-hand bat,Right-arm legbreak,1997-07-29,false,48,36,530,390,71,2,0,68,980,1110,4/9,15
+player-sl-3,SL,Pathum Nissanka,Sri Lanka,batter,Right-hand bat,,1998-05-18,false,42,42,1220,920,79,10,0,0,0,0,-,13
+player-sl-4,SL,Kusal Mendis,Sri Lanka,wicketkeeper,Right-hand bat,,1995-02-02,false,46,45,1290,950,86,10,0,0,0,0,-,25
+player-sl-5,SL,Kusal Perera,Sri Lanka,wicketkeeper,Left-hand bat,,1990-08-17,false,28,27,680,480,84,4,0,0,0,0,-,12
+player-sl-6,SL,Kamindu Mendis,Sri Lanka,all-rounder,Left-hand bat,Right-arm offbreak,1998-09-30,false,22,20,510,380,65,3,0,8,170,220,3/19,8
+player-sl-7,SL,Dasun Shanaka,Sri Lanka,all-rounder,Right-hand bat,Right-arm medium-fast,1991-09-09,false,38,33,620,460,74,3,0,14,310,430,2/16,12
+player-sl-8,SL,Maheesh Theekshana,Sri Lanka,bowler,Right-hand bat,Right-arm offbreak,2000-08-01,false,44,10,40,45,11,0,0,46,920,1030,3/17,9
+player-sl-9,SL,Matheesha Pathirana,Sri Lanka,bowler,Right-hand bat,Right-arm fast,2002-12-18,false,22,3,8,10,4,0,0,35,430,580,4/24,4
+player-sl-10,SL,Nuwan Thushara,Sri Lanka,bowler,Right-hand bat,Right-arm fast-medium,1994-08-06,false,20,2,4,6,3,0,0,28,370,480,5/20,3
+player-sl-11,SL,Dilshan Madushanka,Sri Lanka,bowler,Right-hand bat,Left-arm fast-medium,2000-09-18,false,18,3,6,8,3,0,0,24,350,490,3/24,3
+player-sl-12,SL,Dushmantha Chameera,Sri Lanka,bowler,Right-hand bat,Right-arm fast,1992-01-11,false,24,5,18,20,8,0,0,28,460,620,3/19,5
+player-sl-13,SL,Sadeera Samarawickrama,Sri Lanka,wicketkeeper,Right-hand bat,,1995-08-30,false,20,19,410,320,61,2,0,0,0,0,-,11
+player-sl-14,SL,Bhanuka Rajapaksa,Sri Lanka,batter,Left-hand bat,,1991-10-24,false,22,21,460,330,71,2,0,0,0,0,-,7
+player-sl-15,SL,Dunith Wellalage,Sri Lanka,all-rounder,Left-hand bat,Left-arm orthodox,2003-01-09,false,16,11,140,120,32,0,0,18,320,390,3/9,5
+player-sl-16,SL,Avishka Fernando,Sri Lanka,batter,Right-hand bat,Right-arm medium,1998-04-05,false,24,23,510,410,62,3,0,0,0,0,-,8
+player-sl-17,SL,Chamindu Wickramasinghe,Sri Lanka,all-rounder,Left-hand bat,Right-arm medium-fast,2002-09-06,false,8,6,85,65,26,0,0,6,110,150,2/17,2
+player-sl-18,SL,Asitha Fernando,Sri Lanka,bowler,Right-hand bat,Right-arm fast-medium,1997-07-31,false,14,2,4,6,3,0,0,16,260,370,2/22,3
+player-sl-19,SL,Binura Fernando,Sri Lanka,bowler,Right-hand bat,Left-arm fast-medium,1995-07-12,false,16,3,8,10,5,0,0,20,310,410,3/23,4
+player-sl-20,SL,Jeffrey Vandersay,Sri Lanka,bowler,Right-hand bat,Right-arm legbreak,1990-02-05,false,14,2,5,8,3,0,0,18,270,340,4/24,3
+player-sl-21,SL,Dhananjaya de Silva,Sri Lanka,all-rounder,Right-hand bat,Right-arm offbreak,1991-09-06,false,22,19,340,270,44,0,0,12,250,320,2/18,7
+player-sl-22,SL,Dinesh Chandimal,Sri Lanka,wicketkeeper,Right-hand bat,Right-arm offbreak,1989-11-18,false,18,16,320,260,48,0,0,0,0,0,-,10
+player-sl-23,SL,Ramesh Mendis,Sri Lanka,all-rounder,Right-hand bat,Right-arm offbreak,1995-07-07,false,12,9,110,90,25,0,0,12,220,280,3/15,4
+player-sl-24,SL,Kasun Rajitha,Sri Lanka,bowler,Right-hand bat,Right-arm fast-medium,1993-06-01,false,15,2,4,6,3,0,0,19,290,410,3/27,2
+player-sl-25,SL,Janith Liyanage,Sri Lanka,all-rounder,Right-hand bat,Right-arm medium-fast,1995-07-12,false,10,8,140,110,38,0,0,5,90,130,2/20,3
