@@ -1,9 +1,5 @@
 # Cricket Genius Hub
 
-Create a production-ready full-stack project called "AI-Powered Smart Cricket 
-
-Analytics, Team Management & Decision Support Platform" in this folder.
-
 PROJECT OVERVIEW:
 
 A cricket management platform for professional teams, academies, colleges, 
